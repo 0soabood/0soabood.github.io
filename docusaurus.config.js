@@ -35,6 +35,13 @@ const config = {
     {
       tagName: 'meta',
       attributes: {
+        name: 'google-site-verification',
+        content: '9xbKqHY6aMWXIUJsLjVpKWxj-5wLBZTxajyCuRK9mlk',
+      },
+    },
+    {
+      tagName: 'meta',
+      attributes: {
         name: 'twitter:card',
         content: 'summary_large_image',
       },
