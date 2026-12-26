@@ -10,6 +10,7 @@
     "deploy": "GIT_USER=0soabood docusaurus deploy",
     "clear": "docusaurus clear",
     "serve": "docusaurus serve",
+    "guard": "python3 scripts/parrot_guard.py",
     "write-translations": "docusaurus write-translations",
     "write-heading-ids": "docusaurus write-heading-ids"
   },

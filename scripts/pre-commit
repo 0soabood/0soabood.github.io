@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+# Git pre-commit hook: block leaks / malformed frontmatter in parrot-blog posts.
+# Install: cp scripts/pre-commit .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit
+set -euo pipefail
+
+repo_root=$(git rev-parse --show-toplevel)
+files=$(git diff --cached --name-only --diff-filter=AM -- 'parrot-blog/*.mdx')
+if [ -z "$files" ]; then
+  exit 0
+fi
+
+cd "$repo_root"
+python3 scripts/parrot_guard.py $files
